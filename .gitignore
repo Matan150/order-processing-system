@@ -1,0 +1,16 @@
+# Ignore target folders in ANY sub-directory
+**/target/
+**/*.jar
+
+# Ignore IDE-specific files at the root level
+.vscode/
+.idea/
+*.iml
+
+# Ignore Docker data or logs
+logs/
+mysql_data/
+
+# OS junk
+Thumbs.db
+.DS_Store
