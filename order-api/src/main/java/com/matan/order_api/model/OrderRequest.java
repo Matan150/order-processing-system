@@ -1,0 +1,20 @@
+package com.matan.order_api.model;
+
+import java.io.Serializable;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class OrderRequest implements Serializable{
+    //Serializable means that its safe to send data
+    //this field is controlling the versions
+    private static final long serialVersionUID = 1L;
+
+    private String productId;
+    private Integer quantity;
+    private String customerEmail;
+}

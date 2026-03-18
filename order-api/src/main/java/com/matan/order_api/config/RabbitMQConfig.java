@@ -9,9 +9,9 @@ import org.springframework.amqp.support.converter.MessageConverter;
 @Configuration
 public class RabbitMQConfig {
 
-    public static final String QUEUE = "notification_queue";
-    public static final String EXCHANGE = "notification_exchange";
-    public static final String ROUTING_KEY = "notification.routing.key";
+    public static final String QUEUE = "orders_queue";
+    public static final String EXCHANGE = "orders_exchange";
+    public static final String ROUTING_KEY = "orders.routing.key";
 
     @Bean
     public Queue queue() {

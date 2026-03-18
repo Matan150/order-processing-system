@@ -1,4 +1,4 @@
-package com.matan.order_api.model;
+package com.matan.order_processor.model;
 
 import java.io.Serializable;
 
@@ -9,13 +9,12 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class NotificationRequest /*implements Serializable */{
+public class OrderRequest implements Serializable{
     //Serializable means that its safe to send data
     //this field is controlling the versions
-    // private static final long serialVersionUID = 1L;
+    private static final long serialVersionUID = 1L;
 
-    private String id;
-    private String type;
-    private String recipient;
-    private String message;
+    private String productId;
+    private Integer quantity;
+    private String customerEmail;
 }
